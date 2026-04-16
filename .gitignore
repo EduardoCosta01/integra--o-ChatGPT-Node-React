@@ -1,0 +1,16 @@
+# Dependências e artefatos comuns (raiz do monorepo)
+node_modules/
+**/node_modules/
+
+# Variáveis de ambiente (nunca commitar chaves)
+.env
+.env.*
+!.env.example
+
+# Build
+build/
+**/build/
+
+# Logs e SO
+npm-debug.log*
+.DS_Store
